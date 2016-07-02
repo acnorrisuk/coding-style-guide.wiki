@@ -19,6 +19,7 @@ HTML5 tags should be used (where appropriate), to reflect the semantic content o
 ```
 
 All tags and attributes should be written in lowercase
+
 Quote style should be consistent across the document. Double quotes are preferred. [See Google style guide](https://google.github.io/styleguide/htmlcssguide.xml?showone=HTML_Quotation_Marks#HTML_Quotation_Marks)
 
 ```html
@@ -30,5 +31,6 @@ Quote style should be consistent across the document. Double quotes are preferre
 ```
 
 HTML should be properly indented (including any PHP blocks)
+
 Comments should be used to help developers navigate through the markup
 
