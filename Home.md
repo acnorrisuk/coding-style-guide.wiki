@@ -9,4 +9,4 @@ This purpose of this guide is:
 * Allow multiple developers to work on the project easily
 * Serve as a guide to new developers
 
-Use the navigation in this wiki to view the different sections.
+Use the page navigation in this wiki to view the different sections.
