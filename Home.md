@@ -9,7 +9,7 @@ This purpose of this guide is:
 * Help build and maintain projects over a period of time
 * Ensure consistency between multiple projects
 * Follow best practices and conventions
-* Allow other developers to work on the projects
+* Allow other developers to work on the same projects
 
 Use the page navigation in this wiki to view the different sections.
 
