@@ -2,7 +2,7 @@
 
 This is a living coding style guide developed for my own personal use and will be updated to reflect current best practices in web development. The content is meant to serve as a template rather than a prescriptive document as is designed to help me document and improve on my development.
 
-**Note:** The rest of this guide is written in a formal third person tone as I'm happy for others to fork and improve upon it.  
+*The rest of this guide is written in a formal third person tone as I'm happy for others to fork and improve upon it.*
 
 This purpose of this guide is:
 
