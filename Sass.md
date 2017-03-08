@@ -3,18 +3,28 @@
 Variable names should be chosen for reusability and flexibility. Try to abstract them as much as possible.
 
 ```sass
-// Avoid
+// Too specific
 $purple: #673667;
 $navigation-grey: #777;
 $footer-text: 0.8em;
 
-// Better
+// More abstract
 $brand-color: #673667;
 $medium-grey: #777;
-$small-text: 0.8em;
+$small-font: 0.8em;
 ```
 
-Sass's built it colour functions can also be useful for making variations of common colours:
+It can also be useful to adopt a naming convention to make it easier to remember variables across projects.
+
+```sass
+// Using a standard convention
+$color-brand;
+$font-small;
+$pad-medium;
+$break-large;
+```
+
+Sass's built it colour functions can be useful for making variations of commonly used colours (such as for a button hover state):
 
 ```sass
 // Built in colour functions
@@ -29,10 +39,10 @@ Sass's built it colour functions can also be useful for making variations of com
 
 ##Nesting
 
-Nesting in Sass should be kept to a minimum where possible to avoid specificity issues. As a general rule, if there are more than 3 levels of nesting then consider refactoring the code by adding classes.
+Nesting in Sass should be kept to a minimum to avoid specificity issues and unneeded complexity. As a general rule, if there are more than 3 levels of nesting then the code should be refactored.
 
 ```sass
-// Bad
+// Hard to read and maintain
   .top-nav {
     ul {
       li {
@@ -55,7 +65,7 @@ Nesting in Sass should be kept to a minimum where possible to avoid specificity 
 }
 ```
 
-If you really like your nesting (such as for adding modifiers), you can use the `&` selector provided by Sass. This avoids specificity issues as the CSS gets flattened on compilation.
+Sass provides the `&` selector to nest items without creating extra specificity. This may be used as the CSS gets flattened on compilation.
 
 ```sass
 .button {
@@ -82,7 +92,7 @@ If you really like your nesting (such as for adding modifiers), you can use the 
 
 ##Organisation
 
-To help create more organised code, Sass files can be maintained in a list of partials. This makes it easier to find and update code. A typical structure might be:
+To help create more organised code, Sass files should be maintained in a list of partials. This makes it easier to work on code. A typical structure might be:
 
 * Base (for normalize and resets)
 * Settings (for variables/mixins/helper classes)
