@@ -38,7 +38,7 @@ Try to use classes instead of element selectors or IDs. This leads to more predi
 /* Avoid (unless applicable to all headers) */
 header ul {}
 
-/* Better */
+/* Better /*
 .primary-nav ul {}
 ```
 
