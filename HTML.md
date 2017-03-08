@@ -135,7 +135,7 @@ All form elements should have a label, although these may be hidden in certain c
 <label>Click me<input type="text"></label>
 ```
 
-Many attributes don't require a value to be set like `disabled` or `checked`, so there is no need to set them.
+Many attributes on form elements don't require a value to be set like `disabled` or `checked`, so there is no need to set them.
 
 ```html
 <input type="text" disabled>
