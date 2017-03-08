@@ -58,6 +58,8 @@ Remember that elements contain semantic meanings and should only be used for the
 </section>
 ```
 
+!MENTION DOCUMENT STRUCTURE H2 FOLLOWS H1 - in accessibility too?
+
 ## Style
 
 All tags and attributes should be written in lowercase. This helps prevents bugs and is easier to read.
