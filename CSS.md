@@ -118,7 +118,7 @@ It can also be useful to indicate state by the using the 'is-' prefix.
 .is-active {}
 ```
 
-When using classes or IDs as JS hooks, they should be prefixed by 'js-'. This helps separate the behaviour from the styling and prevents problems when class names may be changed in the future.
+When using classes or IDs as JS hooks, they should be prefixed by 'js-'. This helps separate the behaviour from the styling and prevents problems as class names may be changed in the future.
 
 ```css
 .js-modal {}
