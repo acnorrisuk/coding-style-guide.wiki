@@ -74,19 +74,54 @@ Similarly, quote style should be consistent across the document to prevent hard 
 <img class="hero-image" src="../img/hero-image">
 ```
 
-HTML should be properly indented and be consistent throughout the document. Authors are encouraged to organise content for readability (e.g. putting some elements on the same line)
+HTML should be properly indented and be consistent throughout the document. Authors are encouraged to organise content for readability, such as putting elements on one line or spacing out content.
 
 ```html
-<!-- Sometimes elements work best on one line -->
+<!-- These th elements work best on one line -->
 <table>
   <tr>
-    <th>Heading 1</th>
-    <th>Heading 2</th>
+    <th>Heading</th>
+    <th>Heading</th>
   </tr>
 </table>
 ```
 
-Comments can be used to help developers navigate through the markup.
+```html
+<!-- Spacing out these sections helps readability and organisation -->
+<section>
+  <h2>Heading</h2>
+  <p>Sed ut perspiciatis, unde omnis iste natus error.</p>
+</section>
+
+<section>
+  <h2>Heading</h2>
+  <p>Quae ab illo inventore veritatis et quasi</p>
+</section>
+```
+
+Comments can be used to help developers navigate through the markup, although they don't need to be used on every closing tag.
+
+```html
+<!-- This is probably overkill, any text editor will make this clear -->
+<div class="outer-wrapper">
+  <div class="inner-wrapper">
+    <p>Quae ab illo inventore veritatis et quasi</p>
+  </div><!-- end inner-wrapper -->
+</div><!-- end outer-wrapper -->
+
+<!-- This is a bit more sensible -->
+<!-- Blog post teasers -->
+<section>
+  <article>
+    <h2>Heading</h2>
+    <p>Sed ut perspiciatis, unde omnis iste natus error.</p>
+  </article>
+  <article>
+    <h2>Heading</h2>
+    <p>Quae ab illo inventore veritatis et quasi</p>
+  </article>
+</section>
+```
 
 All form elements should have a label, although these may be hidden in certain cases ([see accessibility section](https://github.com/acnorrisuk/coding-style-guide/wiki/7.-Accessibility)).
 
