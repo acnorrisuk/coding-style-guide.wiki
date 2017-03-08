@@ -10,6 +10,12 @@ The language attribute should be added to the HTML tag as it benefits screen rea
 <html lang="en-GB">
 ```
 
+The character encoding needs to appear in the [first 1024 bytes](https://www.w3.org/International/questions/qa-html-encoding-declarations) of the file, so it's best to place this immediately after the opening head tag.
+
+```html
+<meta charset="utf-8">
+```
+
 The meta viewport tag should not include a maximum scale as this can cause issues on small screens when users may wish to zoom in to view content.
 
 ```html
