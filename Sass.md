@@ -130,6 +130,8 @@ To help create more organised code, Sass files should be maintained in a list of
 
 ## Vendor Prefixes
 
+Vendor prefixes do not need to be written as Autoprefixer can be ran during the compilation step.
+
 ```sass
 // Life is too short for this, let the machines do the work.
 .button {
@@ -138,5 +140,3 @@ To help create more organised code, Sass files should be maintained in a list of
           border-radius: 12px; 
 }
 ```
-
-Vendor prefixes do not need to be written as Autoprefixer can be ran during the compilation step.
