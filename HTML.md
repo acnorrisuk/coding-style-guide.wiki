@@ -44,11 +44,11 @@ Remember that elements contain semantic meanings and should only be used for the
 ```html
 <!-- appropriate use of a div -->
 <section>
-  <div class="col-1>
+  <div class="col-1">
     <h1>Some Heading</h1>
     <p>Sed ut perspiciatis, unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
   </div>
-  <div class="col-2>
+  <div class="col-2">
     <p>Quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt, explicabo.</p>
   </div>
 </section>
