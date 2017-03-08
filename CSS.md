@@ -78,7 +78,7 @@ Comment blocks can also be used to delineate large sections of code to aid visib
 
 ```css
 /*
-* # MAIN NAVIGATION
+* MAIN NAVIGATION
 *
 * Provides styling for .primary-menu
 */
