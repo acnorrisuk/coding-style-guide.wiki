@@ -68,6 +68,7 @@ Nesting in Sass should be kept to a minimum to avoid specificity issues and unne
 Sass provides the `&` selector to nest items without creating extra specificity. This may be used as the CSS gets flattened on compilation.
 
 ```sass
+// The very useful Sass ampersand
 .button {
   padding: 1em 2em;
   font-size: 1.2em;
@@ -78,7 +79,6 @@ Sass provides the `&` selector to nest items without creating extra specificity.
 }
 
 // Compiles to:
-
 .button {
   padding: 1em 2em;
   font-size: 1.2em;
