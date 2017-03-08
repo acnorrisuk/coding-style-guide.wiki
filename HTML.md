@@ -110,7 +110,6 @@ Comments can be used to help developers navigate through the markup, although th
 </div><!-- end outer-wrapper -->
 
 <!-- This is a bit more sensible -->
-
 <!-- Blog Posts -->
 <section>
   <article>
