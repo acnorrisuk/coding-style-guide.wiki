@@ -26,17 +26,17 @@ HTML5 elements should be used where possible to reflect the semantic content of 
 <!-- HTML5 elements in use -->
 <article>
   <header>
-    <h1>What Does WWF Do?</h1>
-    <p>WWF's mission:</p>
+    <h1>Some Heading</h1>
+    <p>A Subheading</p>
   </header>
-  <p>WWF's mission is to stop the degradation of our planet's natural environment,
-  and build a future in which humans live in harmony with nature.</p>
+  <p>Sed ut perspiciatis, unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
 </article>
 ```
 
 Remember that elements contain semantic meanings and should only be used for the correct context ([see MDN](https://developer.mozilla.org/en/docs/Web/HTML/Element)). When marking up content purely for aesthetic purposes `<div>` and `<span>` are the right choice.
 
-```
+```html
+<!-- appropriate use of a div -->
 <section>
   <div class="col-1>
     <h1>Some Heading</h1>
@@ -46,10 +46,19 @@ Remember that elements contain semantic meanings and should only be used for the
     <p>Quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt, explicabo.</p>
   </div>
 </section>
+```
 
-All tags and attributes should be written in lowercase
+All tags and attributes should be written in lowercase. This helps prevents bugs and is easier to read.
 
-Quote style should be consistent across the document. Double quotes are preferred. [See Google style guide](https://google.github.io/styleguide/htmlcssguide.xml?showone=HTML_Quotation_Marks#HTML_Quotation_Marks)
+```html
+<!-- It's not nice to be shouted at -->
+<DIV></DIV>
+
+<!-- better -->
+<div></div>
+```
+
+Similarly, quote style should be consistent across the document to prevent hard to track bugs. Double quotes are preferred. [See Google style guide](https://google.github.io/styleguide/htmlcssguide.xml?showone=HTML_Quotation_Marks#HTML_Quotation_Marks)
 
 ```html
 <!-- Inconsistent -->
