@@ -77,7 +77,7 @@ Sass provides the `&` selector to nest items without creating extra specificity.
   }
 }
 
-/* Compiles to */
+// Compiles to:
 
 .button {
   padding: 1em 2em;
