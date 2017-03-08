@@ -13,4 +13,4 @@ This purpose of this guide is:
 
 Use the page navigation in this wiki to view the different sections.
 
-**NOTE:** Some of this guide is based around the LAMP stack using Wordpress as a CMS
+**NOTE:** This guide is based around the LAMP stack using Wordpress as a CMS and involves advice related to these technologies.
