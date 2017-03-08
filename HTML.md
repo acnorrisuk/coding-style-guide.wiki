@@ -10,7 +10,7 @@ The language attribute should be added to the HTML tag as it benefits screen rea
 <html lang="en-GB">
 ```
 
-The character encoding needs to appear in the first 1024 bytes of the file ([See W3](https://www.w3.org/International/questions/qa-html-encoding-declarations), so it's best to place this immediately after the opening head tag.
+The character encoding needs to appear in the first 1024 bytes of the file ([See W3](https://www.w3.org/International/questions/qa-html-encoding-declarations)), so it's best to place this immediately after the opening head tag.
 
 ```html
 <meta charset="utf-8">
@@ -74,7 +74,17 @@ Similarly, quote style should be consistent across the document to prevent hard 
 <img class="hero-image" src="../img/hero-image">
 ```
 
-HTML should be properly indented (including any PHP blocks)
+HTML should be properly indented and be consistent throughout the document. Authors are encouraged to organise content for readability (e.g. putting some elements on the same line)
+
+```html
+<!-- Sometimes elements work best on one line -->
+<table>
+  <tr>
+    <th>Heading 1</th>
+    <th>Heading 2</th>
+  </tr>
+</table>
+```
 
 Comments can be used to help developers navigate through the markup.
 
