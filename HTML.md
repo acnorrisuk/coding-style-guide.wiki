@@ -1,3 +1,5 @@
+## Doctype & Meta Tags
+
 The HTML5 doctype should be declared as the first line of the document
 
 ```html
