@@ -26,6 +26,8 @@ The meta viewport tag should not include a maximum scale as this can cause issue
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
 
+## Semantics
+
 HTML5 elements should be used where possible to reflect the semantic content of the document ([See W3 Wiki](https://www.w3.org/wiki/HTML_structural_elements#Enter_HTML5_structural_elements)).
 
 ```html
@@ -53,6 +55,8 @@ Remember that elements contain semantic meanings and should only be used for the
   </div>
 </section>
 ```
+
+## Style
 
 All tags and attributes should be written in lowercase. This helps prevents bugs and is easier to read.
 
@@ -122,6 +126,8 @@ Comments can be used to help developers navigate through the markup, although th
   </article>
 </section>
 ```
+
+## Forms
 
 All form elements should have a label, although these may be hidden in certain cases ([see accessibility section](https://github.com/acnorrisuk/coding-style-guide/wiki/7.-Accessibility)).
 
