@@ -1,0 +1,75 @@
+The HTML5 doctype should be declared as the first line of the document
+
+```html
+<!DOCTYPE html>
+```
+
+The language attribute should be added to the HTML tag as it benefits screen readers and search engines.
+
+```html
+<html lang="en-GB">
+```
+
+The meta viewport tag should not include a maximum scale as this can cause issues on small screens when users may wish to zoom in to view content.
+
+```html
+<!-- bad -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+
+<!-- good -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+```
+
+HTML5 elements should be used where possible to reflect the semantic content of the document ([See W3 Wiki](https://www.w3.org/wiki/HTML_structural_elements#Enter_HTML5_structural_elements)).
+
+```html
+<!-- HTML5 elements in use -->
+<article>
+  <header>
+    <h1>What Does WWF Do?</h1>
+    <p>WWF's mission:</p>
+  </header>
+  <p>WWF's mission is to stop the degradation of our planet's natural environment,
+  and build a future in which humans live in harmony with nature.</p>
+</article>
+```
+
+Remember that elements contain semantic meanings and should only be used for the correct context ([see MDN](https://developer.mozilla.org/en/docs/Web/HTML/Element)). When marking up content purely for aesthetic purposes `<div>` and `<span>` are the right choice.
+
+```
+<section>
+  <div class="col-1>
+    <h1>Some Heading</h1>
+    <p>Sed ut perspiciatis, unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+  </div>
+  <div class="col-2>
+    <p>Quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt, explicabo.</p>
+  </div>
+</section>
+
+All tags and attributes should be written in lowercase
+
+Quote style should be consistent across the document. Double quotes are preferred. [See Google style guide](https://google.github.io/styleguide/htmlcssguide.xml?showone=HTML_Quotation_Marks#HTML_Quotation_Marks)
+
+```html
+<!-- Inconsistent -->
+<img class="hero-image" src='../img/hero-image'>
+
+<!-- Better -->
+<img class="hero-image" src="../img/hero-image">
+```
+
+HTML should be properly indented (including any PHP blocks)
+
+Comments can be used to help developers navigate through the markup.
+
+All form elements should have a label, although these may be hidden in certain cases ([see accessibility section](https://github.com/acnorrisuk/coding-style-guide/wiki/7.-Accessibility)).
+
+Many attributes don't require a value to be set like `disabled` or `checked`, so there is no need to set them.
+
+```html
+<input type="text" disabled>
+
+<input type="checkbox" value="1" checked>
+```
+
