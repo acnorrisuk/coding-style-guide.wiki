@@ -126,6 +126,15 @@ Comments can be used to help developers navigate through the markup, although th
 
 All form elements should have a label, although these may be hidden in certain cases ([see accessibility section](https://github.com/acnorrisuk/coding-style-guide/wiki/7.-Accessibility)).
 
+```html
+<!-- Label for input type -->
+<label for="username">Click me</label>
+<input type="text" id="username">
+
+<!-- Labels can also wrap fields instead -->
+<label>Click me<input type="text"></label>
+```
+
 Many attributes don't require a value to be set like `disabled` or `checked`, so there is no need to set them.
 
 ```html
