@@ -1,4 +1,4 @@
-##Variable Names
+## Variable Names
 
 Variable names should be chosen for reusability and flexibility. Try to abstract them as much as possible.
 
@@ -37,7 +37,7 @@ Sass's built it colour functions can be useful for making variations of commonly
 }
 ```
 
-##Nesting
+## Nesting
 
 Nesting in Sass should be kept to a minimum to avoid specificity issues and unneeded complexity. As a general rule, if there are more than 3 levels of nesting then the code should be refactored.
 
@@ -90,7 +90,7 @@ Sass provides the `&` selector to nest items without creating extra specificity.
 }
 ```
 
-##Organisation
+## Organisation
 
 To help create more organised code, Sass files should be maintained in a list of partials. This makes it easier to work on code. A typical structure might be:
 
@@ -128,6 +128,6 @@ To help create more organised code, Sass files should be maintained in a list of
 # imports Base, Settings, Components, Vendors
 ```
 
-##Browser Prefixes
+## Vendor Prefixes
 
-These do not need to be added when writing Sass as Autoprefixer can be ran during the compilation step.
+Vendor prefixes do not need to be written as Autoprefixer can be ran during the compilation step.
