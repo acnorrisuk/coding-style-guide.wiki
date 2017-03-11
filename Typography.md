@@ -22,6 +22,6 @@ The optimal line length for copy is between 45-75 characters per line.
 
 ## Units
 
-Line height should always be set with unitless values as pixels can cause issues ([see Eric Meyer's post])(http://meyerweb.com/eric/thoughts/2006/02/08/unitless-line-heights/).
+Line height should always be set with unitless values as pixels can cause issues ([see Eric Meyer's post](http://meyerweb.com/eric/thoughts/2006/02/08/unitless-line-heights/)).
 
 Setting font sizes in `ems` and `rems` is preferred over `px` as the latter can zooming problems in some browsers.
