@@ -16,7 +16,7 @@ Use a dark grey colour instead of pure black to aid readability (e.g. #444)
 
 The contrast ratio should be at least 4.5:1 (minimum #767676 on a white background). [See Contrastchecker](http://webaim.org/resources/contrastchecker/).
 
-The font size should be around 16px for mobile and 18-22px for desktop.
+The font size should be around 16px computed for mobile and 18-22px computed for desktop.
 
 The optimal line length for copy is between 45-75 characters per line.
 
