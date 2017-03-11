@@ -1,3 +1,9 @@
+## Units
+
+Line height should always be set with unitless values as pixels can cause issues ([see Eric Meyer's post])(http://meyerweb.com/eric/thoughts/2006/02/08/unitless-line-heights/).
+
+Setting font sizes in `ems` and `rems` is preferred over `px` as the latter can zooming problems in some browsers.
+
 ## Headings
 
 When setting heading hierarchy, a modular scale should be used to ensure consistency and create harmony ([see modularscale.com](http://www.modularscale.com/)).
