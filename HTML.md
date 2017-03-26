@@ -18,11 +18,11 @@ The character encoding needs to appear in the first 1024 bytes of the file ([See
 <meta charset="utf-8">
 ```
 
-The meta viewport tag should not include a maximum scale as this can cause issues on small screens when users may wish to zoom in to view content.
+The viewport meta tag should not restrict scaling as this can cause issues on small screens where users may wish to zoom in to view content.
 
 ```html
 <!-- bad -->
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0 user-scalable=no">
 
 <!-- good -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
