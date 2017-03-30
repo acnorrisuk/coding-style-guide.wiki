@@ -84,7 +84,7 @@ http://www.mysite.com/about-us/
 
 Ensure there is a consistent URL structure throughout the site. Avoid using too many subdirectories.
 
-```html
+```apache
 # Possibly too many subdirectories
 http://www.mysite.com/blog/category/theme/mypost/
 # Much cleaner
