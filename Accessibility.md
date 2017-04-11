@@ -29,8 +29,8 @@ Typographic should be chosen and set with readability in mind. Increasing the de
 ```css
 /* an example of readable typography */
 font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-font-size: 110%
-line-height: 1.5
+font-size: 110%;
+line-height: 1.5;
 max-width: 60em;
 ```
 
