@@ -71,6 +71,8 @@ Check links/buttons are clear for colourblind users
 
 Ensure labels are clear for screen readers (e.g. read more links)
 
+Run an accessibility checker such as [WAVE Site Test](http://wave.webaim.org/) to help catch any problems.
+
 ### SEO
 
 Create and implement a redirect list (if required)
