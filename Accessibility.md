@@ -181,6 +181,36 @@ a:focus {
 }
 ```
 
+## Forms 
+
+All form inputs should have labels associated with them. This can be associated using the `for` attribute, or alternative, the label can wrap around the element. This allows users to click the label to use the form controls - this is especially helpful for checkboxes and radio buttons.
+
+```html
+<!-- Using `for` to label an input field -->
+<label for="lastname">Last name:</label> 
+<input type="text" name="lastname" id="lastname">
+
+<!-- Using a wrapping label -->
+<label>Last name:
+  <input type="text" name="lastname">
+</label> 
+```
+
+For form inputs with many options (e.g. multiple radio buttons), you can wrap the group in a `fieldset` and add a `legend`. This can help prevent users from getting lost when using the controls.
+
+```html
+<!-- example of fieldset from [WebAim](http://webaim.org/techniques/forms/controls)
+<fieldset>
+<legend>Choose a shipping method:</legend>
+<input id="overnight" type="radio" name="shipping" value="overnight">
+<label for="overnight">Overnight</label><br>
+<input id="twoday" type="radio" name="shipping" value="twoday">
+<label for="twoday">Two day</label><br>
+<input id="ground" type="radio" name="shipping" value="ground">
+<label for="ground">Ground</label>
+</fieldset>
+```
+
 ## Testing
 
 Mac OS has a built in screenreader (VoiceOver) and Chrome has an upcoming accessibility tool currently hidden behind a flag  ([see guide](https://gist.github.com/marcysutton/0a42f815878c159517a55e6652e3b23a))
