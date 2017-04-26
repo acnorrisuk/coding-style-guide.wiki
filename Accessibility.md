@@ -34,6 +34,26 @@ line-height: 1.5;
 max-width: 60em;
 ```
 
+In general, text should be set in `ems` or `rems` to allow for text resizing in various browsers.
+
+```css
+/* Can cause some issues when zooming in older browsers */
+h1 {
+  font-size: 50px;
+}
+
+/* A more fluid approach */
+h1 {
+  font-size: 3.125em;
+}
+```
+
+Where possible, fluid values should be used (`em`, `rem`, or `%`) on elements to prevent designs from 'breaking' when users zoom into content.
+
+```css
+CHECK BEFORE POSTING EXAMPLE HERE
+```
+
 The contrast ratio of text should not exceed 4.5:1 for normal text and 3:1 for large text. You can test this by using a tool such as [color contrast checker](http://webaim.org/resources/contrastchecker/)
 
 ## Semantics
