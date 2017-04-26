@@ -71,6 +71,8 @@ Check links/buttons are clear for colourblind users
 
 Ensure labels are clear for screen readers (e.g. read more links)
 
+Check users can zoom in (to 200%) without the design breaking
+
 Run an accessibility checker such as [WAVE Site Test](http://wave.webaim.org/) to help catch any problems.
 
 ### SEO
