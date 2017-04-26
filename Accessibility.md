@@ -147,6 +147,7 @@ All `<img>` elements should have an `alt` attribute to describe the content of t
 
 <!-- decorative image -->
 <img src="background.jpg" alt="">
+```
 
 Text alternatives should be provided for `audio` and `video` elements.
 
