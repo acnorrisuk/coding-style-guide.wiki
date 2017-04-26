@@ -201,13 +201,13 @@ For form inputs with many options (e.g. multiple radio buttons), you can wrap th
 ```html
 <!-- example of fieldset from http://webaim.org/techniques/forms/controls -->
 <fieldset>
-<legend>Choose a shipping method:</legend>
-<input id="overnight" type="radio" name="shipping" value="overnight">
-<label for="overnight">Overnight</label><br>
-<input id="twoday" type="radio" name="shipping" value="twoday">
-<label for="twoday">Two day</label><br>
-<input id="ground" type="radio" name="shipping" value="ground">
-<label for="ground">Ground</label>
+  <legend>Choose a shipping method:</legend>
+  <input id="overnight" type="radio" name="shipping" value="overnight">
+  <label for="overnight">Overnight</label><br>
+  <input id="twoday" type="radio" name="shipping" value="twoday">
+  <label for="twoday">Two day</label><br>
+  <input id="ground" type="radio" name="shipping" value="ground">
+  <label for="ground">Ground</label>
 </fieldset>
 ```
 
