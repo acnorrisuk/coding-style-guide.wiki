@@ -199,7 +199,7 @@ All form inputs should have labels associated with them. This can be associated 
 For form inputs with many options (e.g. multiple radio buttons), you can wrap the group in a `fieldset` and add a `legend`. This can help prevent users from getting lost when using the controls.
 
 ```html
-<!-- example of fieldset from [WebAim](http://webaim.org/techniques/forms/controls)
+<!-- example of fieldset from http://webaim.org/techniques/forms/controls -->
 <fieldset>
 <legend>Choose a shipping method:</legend>
 <input id="overnight" type="radio" name="shipping" value="overnight">
