@@ -97,32 +97,6 @@ Heading elements should not be used for subheadings unless they need their own s
 
 ## Naming
 
-All `<img>` elements should have an `alt` attribute to describe the content of the image. Images which are purely decorative should use an empty `alt` attribute. Visit [WebAIM.org](http://webaim.org/techniques/alttext/) to see guidance for providing quality alt text.
-
-```html
-<!-- content image -->
-<img src="cat.jpg" alt="A small cat taking a drink from a bowl">
-
-<!-- decorative image -->
-<img src="background.jpg" alt="">
-```
-
-Ensure all form elements have a label associated. If these need to be hidden for stylistic reasons (for example in a search or login form) then they should be hidden with CSS rather than being set to ``display: none;``
-
-```css
-/* Hiding elements for accessibility */
-.screen-reader {
-position: absolute;
-clip: rect(1px 1px 1px 1px); /* for Internet Explorer */
-clip: rect(1px, 1px, 1px, 1px);
-padding: 0;
-border: 0;
-height: 1px;
-width: 1px;
-overflow: hidden;
-}
-```
-
 Ensure any interactive elements (such as links/buttons or other controls) have a name associated with them.
 
 ```html
@@ -141,6 +115,40 @@ Ensure any interactive elements (such as links/buttons or other controls) have a
   <title>Company Logo</title>
 </svg>
 ```
+
+It may also be necessary to add in content just for screen readers to help describe content. To do this you can apply a screen reader only class to your markup.
+
+```css
+/* Show to assistive technology */
+.screen-reader {
+position: absolute;
+clip: rect(1px 1px 1px 1px); /* for Internet Explorer */
+clip: rect(1px, 1px, 1px, 1px);
+padding: 0;
+border: 0;
+height: 1px;
+width: 1px;
+overflow: hidden;
+}
+```
+
+```html
+<!-- Using a screen reader class to add more information -->
+<a href="some-url.com">Read more<span class="screen-reader-text"> about cute kittens</span></a>
+```
+
+## Media
+
+All `<img>` elements should have an `alt` attribute to describe the content of the image. Images which are purely decorative should use an empty `alt` attribute. Visit [WebAIM.org](http://webaim.org/techniques/alttext/) to see guidance for providing quality alt text.
+
+```html
+<!-- content image -->
+<img src="cat.jpg" alt="A small cat taking a drink from a bowl">
+
+<!-- decorative image -->
+<img src="background.jpg" alt="">
+
+Text alternatives should be provided for `audio` and `video` elements.
 
 ## Functionality
 
@@ -171,9 +179,6 @@ a:focus {
   outline: 3px solid #ffbf47;
 }
 ```
-
-Text alternatives should be provided for ``audio`` and ``video`` elements.
-
 
 ## Testing
 
