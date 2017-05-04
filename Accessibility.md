@@ -243,7 +243,14 @@ Some common accessibility testing tools:
 
 [Tenon Site Test](https://tenon.io/)
 
-[18F Accessibility Checklist](https://pages.18f.gov/accessibility/checklist/)
+Some accessibility checklists:
 
+[Webaim Checklist](http://webaim.org/standards/wcag/checklist)
 
+[18F Checklist](https://pages.18f.gov/accessibility/checklist/)
 
+Some accessibility guides:
+
+[A11y Style Guide](a11y-style-guide.com)
+
+[A11y Project](a11yproject.com)
