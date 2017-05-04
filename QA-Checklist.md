@@ -119,6 +119,8 @@ Enable browser caching
 
 Enable server caching (if required)
 
+Enable ad tracking & Goals (if required)
+
 ## Periodic Review
 
 Update WP core and plugins
