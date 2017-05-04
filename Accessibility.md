@@ -251,6 +251,8 @@ Some accessibility checklists:
 
 Some accessibility guides:
 
+[WCAG Guidelines](https://www.w3.org/TR/WCAG20/)
+
 [A11y Style Guide](a11y-style-guide.com)
 
 [A11y Project](a11yproject.com)
