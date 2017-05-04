@@ -6,13 +6,13 @@ Always declare the correct doctype. Omitting it can result in unexpected and bro
 <!doctype html>
 ```
 
-Make sure a language attribute is added to the ``html`` element. This allow screen readers to read out text with the correct voice profile and can help with spelling highlighting for users filling out forms.
+Make sure a language attribute is added to the `html` element. This allow screen readers to read out text with the correct voice profile and can help with spelling highlighting for users filling out forms.
 
 ```html
 <html lang="en-GB">
 ```
 
-The viewport meta tag should not restrict scaling as this can cause issues on small screens where users may wish to zoom in to view content.
+The viewport meta tag should not restrict scaling as this can cause issues on small screens where users may wish to zoom in to view content (Note: most browsers now ignore the restrictions, but it's safer not to add it just in case).
 
 ```html
 <!-- bad -->
@@ -206,7 +206,7 @@ a:focus {
 All form inputs should have labels associated with them. This can be associated using the `for` attribute, or alternative, the label can wrap around the element. This allows users to click the label to use the form controls - this is especially helpful for checkboxes and radio buttons.
 
 ```html
-<!-- Using `for` to label an input field -->
+<!-- Using for to label an input field -->
 <label for="lastname">Last name:</label> 
 <input type="text" name="lastname" id="lastname">
 
