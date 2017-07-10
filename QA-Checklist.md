@@ -95,13 +95,13 @@ Add rich snippets (if required)
 
 ### Performance
 
-Files concatenated
+Concatenate files
 
-Files minified
+Minify files
 
-Images optimised
+Optimise images
 
-Gzip enabled
+Enable GZip
 
 Reduce render blocking scripts
 
