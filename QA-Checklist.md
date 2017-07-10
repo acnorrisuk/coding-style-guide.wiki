@@ -131,7 +131,7 @@ Add website goals
 
 Enable ad tracking (if required)
 
-## After Launch + Periodic Review
+## After Launch & Periodic Review
 
 Update WP core and plugins
 
