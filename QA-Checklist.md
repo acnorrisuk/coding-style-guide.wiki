@@ -1,4 +1,4 @@
-## Pre Launch
+## Prior to Launch
 
 ### Functionality
 
@@ -107,7 +107,7 @@ Reduce render blocking scripts
 
 Conditionally load resources (where appropriate)
 
-## Post Launch
+## On Launch
 
 Activate indexing
 
@@ -131,7 +131,7 @@ Add website goals
 
 Enable ad tracking (if required)
 
-## Periodic Review
+## After Launch + Periodic Review
 
 Update WP core and plugins
 
