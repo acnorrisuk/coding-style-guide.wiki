@@ -127,7 +127,9 @@ Enable browser caching
 
 Enable server caching (if required)
 
-Enable ad tracking & Goals (if required)
+Add website goals
+
+Enable ad tracking (if required)
 
 ## Periodic Review
 
