@@ -10,6 +10,8 @@ Check tel/email clickable (if applicable)
 
 Check any forms work and are set to the client's email address
 
+Check downloads
+
 ### Content
 
 Check copy for placeholder text
@@ -37,13 +39,15 @@ Test on a variety of common browsers/devices e.g:
 
 Remove any temporary comments (especially from HTML)
 
+Remove any debug statements (e.g. console.log)
+
 Check for hardcoded links (e.g. pointing to localhost)
 
 Check document outline structure (e.g. h2 follows h1)
 
-Check titles are formatted correctly (e.g. page | site.com)
+Check titles are formatted correctly, including the homepage (e.g. page | site.com)
 
-Check the console log for errors
+Check the console for errors
 
 Validate HTML for missing tags / errors. Use the [Nu Html Checker](https://validator.w3.org/nu/). *Note:* Use best judgement for whether errors need fixing.
 
@@ -53,7 +57,7 @@ Remove database revisions
 
 Check correct users and privileges are set
 
-Attribute any content to client username
+Attribute any content to client username if required
 
 ### Accessibility
 
@@ -73,7 +77,7 @@ Ensure labels are clear for screen readers (e.g. read more links)
 
 Check users can zoom in (to 200%) without the design breaking
 
-Run an accessibility checker such as [WAVE Site Test](http://wave.webaim.org/) to help catch any problems.
+Run an accessibility checker such as [WAVE Site Test](http://wave.webaim.org/) to help catch any additional problems.
 
 ### SEO
 
@@ -82,6 +86,10 @@ Create and implement a redirect list (if required)
 Add meta descriptions (where required)
 
 Enable canonical URLs (where required)
+
+Check robots.txt is set correctly
+
+Check content is indexable (wp reading settings)
 
 Add rich snippets (if required)
 
