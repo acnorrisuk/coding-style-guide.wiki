@@ -78,7 +78,7 @@ Ensure labels are clear for screen readers (e.g. read more links)
 
 Check users can zoom in (to 200%) without the design breaking
 
-Run an accessibility checker such as [WAVE Site Test](http://wave.webaim.org/) to help catch any additional problems.
+Run an accessibility checker such as [WAVE Site Test](http://wave.webaim.org/) or [aXe](https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd) to help catch any additional problems.
 
 ### SEO
 
