@@ -32,8 +32,8 @@ Test on a variety of common browsers/devices e.g:
 * Firefox
 * Opera Mini
 * iPhone / iPad
-* Android tablet/phone
-* Windows tablet/phone
+* Android tablet / phone
+* Windows tablet / phone
 
 ### Coding
 
