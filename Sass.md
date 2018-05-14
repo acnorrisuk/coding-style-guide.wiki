@@ -17,7 +17,7 @@ $small-font: 0.8em;
 It can also be useful to adopt a naming convention to make it easier to remember variables across projects.
 
 ```sass
-// Using a standard convention
+// Using a standard convention ($type-variation)
 $color-brand;
 $font-small;
 $pad-medium;
