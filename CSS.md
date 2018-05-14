@@ -1,4 +1,4 @@
-##Style
+## Style
 
 When writing CSS declarations try to maintain a clear style. Putting properties and values on their own lines aids readability.
 
@@ -30,7 +30,7 @@ margin-top: 10px;
 background-color: green;
 ```
 
-##Selectors
+## Selectors
 
 Try to use classes instead of element selectors or IDs. This leads to more predictable and easier to maintain code.
 
