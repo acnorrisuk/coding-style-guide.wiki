@@ -50,10 +50,6 @@ h1 {
 
 Where possible, fluid values should be used (`em`, `rem`, or `%`) on elements to prevent designs from 'breaking' when users zoom into content.
 
-```css
-CHECK BEFORE POSTING EXAMPLE HERE
-```
-
 The contrast ratio of text should not exceed 4.5:1 for normal text and 3:1 for large text. You can test this by using a tool such as [color contrast checker](http://webaim.org/resources/contrastchecker/)
 
 Ensure that you aren't just using color to convey meaning (e.g. links, buttons, form validation) as this may not be seen by all users. 
