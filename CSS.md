@@ -62,7 +62,7 @@ If you do need to descendent selectors, it isn't necessary to state every elemen
 .main-nav a {}
 ```
 
-##Comments
+## Comments
 
 Short comments should be added when code is confusing or contains hacks / workarounds which developers need to be made aware of.
 
@@ -84,7 +84,7 @@ Comment blocks can also be used to delineate large sections of code to aid visib
 */
 ```
 
-##Naming
+## Naming
 
 Selectors in CSS should be written in 'kebab-case'. This helps separate it from JS (which uses 'camelCase'). It is also the pattern CSS uses itself when delimiting words (e.g border-radius).
 
